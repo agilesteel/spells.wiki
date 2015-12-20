@@ -57,3 +57,5 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
     ```scala
     import PartialSpells._
     ```
+
+Note that all examples in the entire wiki assume seamless DI with implicit usage.
