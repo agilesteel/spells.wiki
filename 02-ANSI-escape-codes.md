@@ -26,5 +26,5 @@ scala> AnsiStyle.Random
 res1: spells.AnsiModule#AnsiStyle = sample
 
 scala> AnsiStyle.All
-res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(sample, sample, sample, sample, sample, sample, sample, sample)
+res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(sample, ..., sample)
 ```
