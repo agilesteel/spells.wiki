@@ -1,3 +1,5 @@
+There are several ways to use spells in your projects. They all depend on how much you trust it. Note, that spells itself does not provide an "all you can eat" `object`, it provides a `trait` instead!
+
 ## Dependency Injection (DI)
 
 1. Seamless (100% trust)
@@ -9,10 +11,17 @@
 
     package object company extends Spells
     ```
-2. Transparent (0% trust)
+
+2. Transparent (50% trust)
 
     ```scala
     private object Spells extends spells.Spells
+    ```
+
+3. Partial (0% trust)
+
+    ```scala
+    private object PartialSpells extends spells.A with spells.B with spells.C
     ```
 
 ## Usage
@@ -26,6 +35,7 @@
 
     // spells is already injected, because of the way the `package` keyword is used
     ```
+
 2. Seamless explicit usage (requires seamless DI)
 
     ```scala
@@ -39,5 +49,11 @@
 3. Transparent usage (requires transparent DI)
 
     ```scala
-    import Spells._ // note, that your object is imported, spells, the library only provides Spells as a trait
+    import Spells._
+    ```
+
+4. Partial usage (requires partial DI)
+
+    ```scala
+    import PartialSpells._
     ```
