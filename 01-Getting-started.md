@@ -1,4 +1,4 @@
-There are several ways to use spells in your projects. They all depend on how much you trust it. Note, that spells itself does not provide an "all you can eat" `object`, it provides a `trait` instead!
+Spells itself does not provide an "all you can eat" `object`, it provides a `trait` instead! Therefore, there are several ways to use spells in your project. They all depend on how much you trust it.
 
 ## Dependency Injection (DI)
 
@@ -18,7 +18,7 @@ There are several ways to use spells in your projects. They all depend on how mu
     private object Spells extends spells.Spells
     ```
 
-3. Partial (0% trust)
+3. Partial (0% trust) ([read more](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FSpells.scala))
 
     ```scala
     private object PartialSpells extends spells.A with spells.B with spells.C
@@ -26,7 +26,7 @@ There are several ways to use spells in your projects. They all depend on how mu
 
 ## Usage
 
-1. Seamless implicit usage (requires seamless DI and a company level style guide for imports)
+1. Seamless implicit usage (requires seamless DI and a company wide style guide for using imports)
 
     ```scala
     package com.company
