@@ -1,0 +1,1 @@
+There are multiple ways to use spells in your projects. They all depend on how much you trust it.
