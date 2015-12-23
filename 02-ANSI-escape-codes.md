@@ -1,17 +1,14 @@
-Spells started as a tiny util library, which was concentrating on [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code)s, which is why they are used all over spells.
-
-The core abstraction is called `AnsiStyle`, defined in the [AnsiModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnsiModule.scala).
-Every String can be converted into an `AnsiStyle` like this:
+Spells started as a tiny util library, which was concentrating on [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code)s, which is why they are used all over spells. The core abstraction is called `AnsiStyle`, defined in the [AnsiModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnsiModule.scala). Every String can be converted into an `AnsiStyle` like this:
 
 ```scala
 scala> "my awesome style".toAnsiStyle
 res0: spells.AnsiModule#AnsiStyle = my awesome stylesample
 ```
 
-The `toAnsiStyle` factory understands human readable styles (in capital camel case), like:
+The `toAnsiStyle` factory understands human readable styles (in capital camel case) as well, like:
 ```scala
 scala> "Red".toAnsiStyle
-res0: spells.AnsiModule#AnsiStyle = sample
+res0: spells.AnsiModule#AnsiStyle = sample // this makes more sense in a terminal, I promise :)
 ```
 
 Notice how spells attempts to provide a sample of the given style.
@@ -20,11 +17,11 @@ Spells provides a few codes out of the box:
 
 ```scala
 scala> AnsiStyle.Green
-res0: spells.AnsiModule#AnsiStyle = sample
+res0: spells.AnsiModule#AnsiStyle = sample // this makes more sense in a terminal, I promise :)
 
 scala> AnsiStyle.Random
-res1: spells.AnsiModule#AnsiStyle = sample
+res1: spells.AnsiModule#AnsiStyle = sample // this makes more sense in a terminal, I promise :)
 
-scala> AnsiStyle.All
+scala> AnsiStyle.All // this makes more sense in a terminal, I promise :)
 res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(sample, ..., sample)
 ```
