@@ -1,5 +1,4 @@
-Spells provides an implicit conversion from `Any` to `AnsiString`,
-which in turn provides a method called `in`, which expects an instance of `AnsiModule#AnsiStyle` as its argument
+Spells provides an implicit conversion from `Any` to `AnsiString`, defined in the [AnsiModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnsiModule.scala), which in turn provides a method called `in`, which expects an instance of `AnsiModule#AnsiStyle` as its argument
 and returns a `String` produced by the `toString` method called on `Any` wrapped in the given style. This means that `in` can be called on any type:
 
 ```scala
