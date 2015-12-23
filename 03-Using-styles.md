@@ -33,11 +33,11 @@ scala> message.cyan // 'message' already contains an ansi code!
 res1: String = The id: 4711 is very important to me. // the whole String is cyan now
 ```
 
-Fortunately spells provides a solution\* in the form of a method called `styled`:
+Fortunately spells provides a solution in the form of a method called `styled`:
 
 ```scala
 scala> styled(message)(Cyan) // the green style is preserved
 res2: String = The id: 4711 is very important to me.
 ```
 
-\* Note that `styled` has to traverse its input to do the magic trick, calling it is thus slower than calling `in`.
+Note that `styled` has to traverse its input to do the magic trick, calling it is thus slower than calling `in`.
