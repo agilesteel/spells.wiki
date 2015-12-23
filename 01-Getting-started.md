@@ -2,7 +2,7 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
 
 ## Dependency Injection (DI)
 
-1. Seamless (100% trust)
+1. Seamless (100% trust)(recommended)
 
     ```scala
     package com
@@ -26,7 +26,7 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
 
 ## Usage
 
-1. Seamless implicit usage (requires seamless DI and a company wide style guide related to packages and imports)
+1. Seamless implicit usage (requires seamless DI and a company wide style guide related to packages and imports)(recommended)
 
     ```scala
     package com.company
