@@ -40,4 +40,4 @@ scala> styled(message)(Cyan) // the green style is preserved
 res2: String = The id: 4711 is very important to me.
 ```
 
-Note that `styled` has to traverse its input to do the magic trick, calling it is thus slower than calling `in`.
+Note that `styled` has to traverse its input to do the trick, calling it is thus slower than calling `in`.
