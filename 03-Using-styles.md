@@ -29,7 +29,7 @@ id: Int = 4711
 scala> val message = s"The id: ${id.green} is very important to me."
 message: String = The id: 4711 is very important to me.
 
-scala> message.cyan // who would have thought that 'message' already contained an ansi code?
+scala> message.cyan // 'message' already contains an ansi code!
 res1: String = The id: 4711 is very important to me. // the whole String is cyan now
 ```
 
