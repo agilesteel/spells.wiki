@@ -7,9 +7,38 @@ scala> 1337 in Cyan
 res0: String = 1337
 ```
 
-Spells provides convenience methods out of the box, which call `in` behind the scenes. Here is the same example rewritten using one of the convenience methods:
+Spells provides convenience methods out of the box, which call `in` behind the scenes:
 
 ```scala
 scala> 1337.cyan
 res0: String = 1337
 ```
+
+These tools are very convenient to use, but their convenience comes at a price: the styles override each other:
+
+```scala
+scala> "example".green.yellow
+res0: String = example // in a terminal this would be yellow
+```
+
+This behavior is very unfortunate, because in some cases you do not have control over the value you are about to apply a style to:
+
+```scala
+scala> val id = 4711
+id: Int = 4711
+
+scala> val message = s"The id: ${id.green} is very important to me."
+message: String = The id: 4711 is very important to me.
+
+scala> message.cyan // who would have thought that 'message' already contained an ansi code?
+res1: String = The id: 4711 is very important to me. // the whole String is cyan now
+```
+
+Fortunately spells provides a solution\* in the form of a method called `styled`:
+
+```scala
+scala> styled(message)(Cyan) // the green style is preserved
+res2: String = The id: 4711 is very important to me.
+```
+
+\* Note that `styled` has to traverse its input to do the magic trick, calling it is thus slower than calling `in`.
