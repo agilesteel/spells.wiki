@@ -7,3 +7,5 @@ res0: scala.util.Try[Unit] = Success(())
 scala> Clipboard.readString
 res1: scala.util.Try[String] = Success(Hello World!)
 ```
+
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/05-Staying-on-the-current-line) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/07-Measuring-the-execution-time)
