@@ -1,27 +1,30 @@
 In the [CustomRenderingModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FCustomRenderingModule.scala) spells defines a `trait CustomRendering` with a single unimplemented method `rendered`. There are quite a few implementations of `CustomRendering` all over spells and they are sometimes used as _type class_ instances. Here are a few examples:
 
 ```scala
-scala> import scala.concurrent.duration._
-import scala.concurrent.duration._
-
-scala> println(61.minutes.toString)
+scala> println(61.minutes.toString) // scala.concurrent.duration.FiniteDuration
 61 minutes
 
 scala> println(61.minutes.rendered)
 1 hour 1 minute
+```
 
+```scala
 scala> println(java.util.Calendar.getInstance.toString)
 java.util.GregorianCalendar[time=1451071278007,areFieldsSet=true,areAllFieldsSet=true,lenient=true,zone=sun.util.calendar.ZoneInfo[id="Europe/Berlin",offset=3600000,dstSavings=3600000,useDaylight=true,transitions=143,lastRule=java.util.SimpleTimeZone[id=Europe/Berlin,offset=3600000,dstSavings=3600000,useDaylight=true,startYear=0,startMode=2,startMonth=2,startDay=-1,startDayOfWeek=1,startTime=3600000,startTimeMode=2,endMode=2,endMonth=9,endDay=-1,endDayOfWeek=1,endTime=3600000,endTimeMode=2]],firstDayOfWeek=1,minimalDaysInFirstWeek=1,ERA=1,YEAR=2015,MONTH=11,WEEK_OF_YEAR=52,WEEK_OF_MONTH=4,DAY_OF_MONTH=25,DAY_OF_YEAR=359,DAY_OF_WEEK=6,DAY_OF_WEEK_IN_MONTH=4,AM_PM=1,HOUR=8,HOUR_OF_DAY=20,MINUTE=21,SECOND=18,MILLISECOND=7,ZONE_OFFSET=3600000,DST_OFFSET=0]
 
 scala> println(java.util.Calendar.getInstance.rendered)
 Friday, December 25, 2015 20:21:18.007 +0100 CET
+```
 
+```scala
 scala> println(new java.util.Date().toString)
 Fri Dec 25 20:21:18 CET 2015
 
 scala> println(new java.util.Date().rendered)
 Friday, December 25, 2015 20:21:18.007 +0100 CET
+```
 
+```scala
 scala> println(new Exception().toString)
 java.lang.Exception
 
@@ -70,19 +73,25 @@ java.lang.Exception
      at sbt.Logger$$anon$4.apply(Logger.scala:85)
      at sbt.TrapExit$App.run(TrapExit.scala:248)
      at java.lang.Thread.run(Unknown Source)
+```
 
+```scala
 scala> println(((_: Int) => "Hello World!").toString)
 <function1>
 
 scala> println(((_: Int) => "Hello World!").rendered)
 Int => java.lang.String
+```
 
+```scala
 scala> println((61.minutes -> new java.util.Date).toString)
 (61 minutes,Fri Dec 25 20:41:06 CET 2015)
 
 scala> println((61.minutes -> new java.util.Date).rendered)
 1 hour 1 minute -> Friday, December 25, 2015 20:41:43.784 +0100 CET
+```
 
+```scala
 scala> println(Array(1.second, 26.hours, 61.minutes).toString)
 [Lscala.concurrent.duration.FiniteDuration;@2780cdcd
 
