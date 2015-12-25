@@ -1,1 +1,1 @@
-[:arrow_left:](https://github.com/agilesteel/spells/wiki/07-Measuring-execution-time) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering)
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/07-Measuring-the-execution-time) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering)
