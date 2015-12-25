@@ -22,7 +22,8 @@ object SpinningWheel {
   
   def hide(): Unit = on = false
 
-  private def off = !on
   @volatile private var on: Boolean = false
+
+  private def off = !on
 }
 ```
