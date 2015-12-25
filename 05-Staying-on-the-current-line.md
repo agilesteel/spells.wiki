@@ -27,3 +27,5 @@ object SpinningWheel {
   private def off = !on
 }
 ```
+
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/04-Printing-to-the-console) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/06-Writing-to-the-clipboard)
