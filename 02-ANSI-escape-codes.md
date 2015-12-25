@@ -25,3 +25,5 @@ res1: spells.AnsiModule#AnsiStyle = sample
 scala> AnsiStyle.All // this makes more sense in a terminal, I promise :)
 res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(sample, ..., sample)
 ```
+
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/01-Getting-started) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/03-Using-styles)
