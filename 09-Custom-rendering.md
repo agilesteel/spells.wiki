@@ -103,4 +103,4 @@ scala.Array[scala.concurrent.duration.FiniteDuration] with 3 elements:
 2 | 1 hour 1 minute
 ```
 
-[:arrow_left:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/09-Custom-rendering)
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/10-StringOps)
