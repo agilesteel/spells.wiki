@@ -11,4 +11,5 @@ scala> val (theAnswer, duration) = measureExecutionTime(fetchTheAnswer)
 theAnswer: Int = 42
 duration: scala.concurrent.duration.Duration = 3000178505 nanoseconds
 ```
+
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/06-Writing-to-the-clipboard) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/06-Writing-to-the-clipboard)
