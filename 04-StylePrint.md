@@ -1,8 +1,7 @@
 In the [StylePrintModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStylePrintModule.scala) spells shadows\* methods `print`, `println` originally defined in [scala.Predef](http://www.scala-lang.org/api/current/index.html#scala.Predef$). These methods merely wrap their respective inputs in a call to `styled` ([read more](https://github.com/agilesteel/spells/wiki/03-Using-styles)) before delegating to [scala.Console](http://www.scala-lang.org/api/current/index.html#scala.Console$):
 
 ```scala
-def println(input: Any = "")
-           (implicit style: AnsiModule#AnsiStyle = AnsiStyle.Reset): Unit = 
+def println(input: Any = "")(implicit style: AnsiModule#AnsiStyle = AnsiStyle.Reset) = 
   Console.println(styled(input)(style))
 ```
 
