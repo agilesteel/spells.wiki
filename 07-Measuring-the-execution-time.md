@@ -1,4 +1,4 @@
-In the [MiscModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FMiscModule.scala) spells defines miscellaneous utility methods, which were too small for a distinctive module. Among them is a method called `measureExecutionTime`:
+In the [MiscModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FMiscModule.scala) spells defines miscellaneous utility methods, which are too small for a distinctive module. Among them is a method called `measureExecutionTime`:
 ```scala
 scala> def fetchTheAnswer(): Int = {
      |   Thread.sleep(3000)
