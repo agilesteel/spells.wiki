@@ -7,7 +7,8 @@ scala> def fetchTheAnswer(): Int = {
      | }
 fetchTheAnswer: ()Int
 
-scala> val (theAnswer, duration) = measureExecutionTime(fetchTheAnswer)
+scala> val result @ (theAnswer, duration) = measureExecutionTime(fetchTheAnswer)
+result: (Int, scala.concurrent.duration.Duration) = (42,3000178505 nanoseconds)
 theAnswer: Int = 42
 duration: scala.concurrent.duration.Duration = 3000178505 nanoseconds
 ```
