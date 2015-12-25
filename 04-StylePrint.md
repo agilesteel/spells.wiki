@@ -19,4 +19,4 @@ def printerr(error: Any): Unit = Console.err.println(erred(error))
 def erred(error: Any): String = styled(error)(AnsiStyle.Red)
 ```
 
-\* Every time you call `print` or `println` the ones defined in spells are called instead of the ones defined in the standard library.
+\* Every time you call `print` or `println` with spells in scope, the ones defined in spells are called instead of the ones defined in [scala.Predef](http://www.scala-lang.org/api/current/index.html#scala.Predef$).
