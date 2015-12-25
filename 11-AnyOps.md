@@ -5,7 +5,7 @@ scala> class `One + Two`
 defined class One$u0020$plus$u0020Two
 
 scala> println(new (`One + Two`).decodedClassName)
-One$u0020$plus$u0020Two
+some.package.One + Two
 
 scala> println(new (`One + Two`).decodedSimpleClassName)
 One + Two
