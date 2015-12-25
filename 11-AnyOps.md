@@ -1,0 +1,1 @@
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/10-StringOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/11-AnyOps)
