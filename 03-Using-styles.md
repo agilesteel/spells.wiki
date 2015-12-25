@@ -41,3 +41,5 @@ res2: String = The id: 4711 is very important to me.
 ```
 
 Note that `styled` has to traverse its input to do the trick, calling it is thus slower than calling `in`.
+
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/02-ANSI-escape-codes) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/04-Printing-to-the-console)
