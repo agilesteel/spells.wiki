@@ -20,3 +20,5 @@ def erred(error: Any): String = styled(error)(AnsiStyle.Red)
 ```
 
 \* Every time `print` or `println` are invoked with spells in scope, the ones defined in spells are called instead of the ones defined in [scala.Predef](http://www.scala-lang.org/api/current/index.html#scala.Predef$).
+
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/04-Using-Styles) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/07-Staying-on-the-current-line)
