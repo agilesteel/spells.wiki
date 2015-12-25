@@ -1,0 +1,1 @@
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/09-Custom-rendering)
