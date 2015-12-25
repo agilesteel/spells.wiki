@@ -1,0 +1,28 @@
+In the [ClearPrintModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FClearPrintModule.scala) spells defines methods `clearPrint` and `clearPrintln`, which erase the characters in the current line and move the carrot to the beginning of the line, before calling `print` or `println` respectively:
+
+```scala
+import scala.concurrent._
+
+object SpinningWheel {
+  private var on: Boolean = false
+  private def off = !on
+  
+  def hide(): Unit = on = false
+  
+  def show()(implicit ec: ExecutionContext = ExecutionContext.Implicits.global): Unit = {
+    if (off) {
+      on = true
+  
+      Future {
+        while (on) {
+          clearPrint('/'); Thread sleep 500
+          clearPrint('-'); Thread sleep 500
+          clearPrint('\\'); Thread sleep 500
+        }
+  
+        clearPrintln()
+      }
+    }
+  }
+}
+```
