@@ -6,6 +6,13 @@ Hello
 World!
 ```
 
+The default value `availableWidthInCharacters` can be found in [reference.conf](https://github.com/agilesteel/spells/blob/master/src/main/resources/reference.conf) and the [Configuration](https://github.com/agilesteel/spells/wiki/Configuration) page shows how to retrieve it programmatically.
+
+```scala
+scala> println("Hello World!".wrappedOnSpaces)
+Hello World!
+```
+
 ```scala
 scala> class `One + Two`
 defined class One$u0020$plus$u0020Two
