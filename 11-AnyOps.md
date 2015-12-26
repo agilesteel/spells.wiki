@@ -1,4 +1,4 @@
-[:arrow_left:](https://github.com/agilesteel/spells/wiki/10-StringOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/10-StringOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/12-Xray)
 
 In the [AnyOpsModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStringOpsModule.scala) spells defines utilities for `Any`:
 
@@ -13,4 +13,4 @@ scala> println(new (`One + Two`).decodedSimpleClassName)
 One + Two
 ```
 
-[:arrow_left:](https://github.com/agilesteel/spells/wiki/10-StringOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/10-StringOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/12-Xray)
