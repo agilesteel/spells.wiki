@@ -7,13 +7,20 @@ scala> "style".toAnsiStyle
 res0: spells.AnsiModule#AnsiStyle = stylesample
 ```
 
+Notice how spells attempts to provide a sample of the given style.
+
+```scala
+scala> "\u001b[34m".toAnsiStyle
+res0: spells.AnsiModule#AnsiStyle = Blue // printed in blue
+```
+
 The `toAnsiStyle` factory understands human readable styles (in capital camel case) as well, like:
+
 ```scala
 scala> "Red".toAnsiStyle
 res0: spells.AnsiModule#AnsiStyle = Red // printed in red
 ```
 
-Notice how spells attempts to provide a sample of the given style.
 The list of all the ansi escape codes can be found [here](http://ascii-table.com/ansi-escape-sequences.php).
 Spells provides a few codes out of the box:
 
