@@ -1,3 +1,5 @@
+[:arrow_right:](https://github.com/agilesteel/spells/wiki/02-ANSI-escape-codes)
+
 Spells itself does not provide an "all you can eat" `object`, it provides a `trait` instead! Therefore, there are several ways to use spells in your project. They all depend on how much you trust it.
 
 ## Dependency Injection (DI)
