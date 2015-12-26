@@ -31,4 +31,31 @@ The implementation of `xrayed` is fairly straightforward. The rendering of the `
 * many things, like styles, visibility of keys or short (still clickable!) `StackTraceElement`s are configurable ([read more](https://github.com/agilesteel/spells/wiki/Configuration))
 * it is possible to add your own content to an `XrayReport` by calling `withAdditionalContent` on it, which creates another instance of the `XrayReport`
 
+Since `xrayed` uses [TypeTags](http://docs.scala-lang.org/overviews/reflection/typetags-manifests.html) it is fairly easy to construct a situation where a `TypeTag` is not in scope and thus `xrayed` will not compile:
+
+```scala
+scala> def method[T](value: T): spells.XrayModule#XrayReport[T] = xrayed(value)
+<console>:20: error: No TypeTag available for T
+Error occurred in an application involving default arguments.
+       def method[T](value: T): spells.XrayModule#XrayReport[T] = xrayed(value)
+                                                                        ^
+```
+
+In this case either ask the compiler to provide a `TypeTag` or use `xrayedWeak` instead:
+
+```scala
+scala> import scala.reflect.runtime.universe._
+import scala.reflect.runtime.universe._
+
+scala> def method[T: TypeTag](value: T): spells.XrayModule#XrayReport[T] = xrayed(value)
+method: [T](value: T)(implicit evidence$1: reflect.runtime.universe.TypeTag[T])spells.XrayModule#XrayReport[T]
+```
+
+```scala
+scala> def method[T](value: T): spells.XrayModule#XrayReport[T] = xrayedWeak(value)
+method: [T](value: T)spells.XrayModule#XrayReport[T]
+```
+
+:fire: `xray` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541), which I have yet to reproduce and either fix of work around.
+
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
