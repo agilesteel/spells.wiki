@@ -19,6 +19,9 @@ The `toAnsiStyle` factory understands human readable styles (in capital camel ca
 ```scala
 scala> "Red".toAnsiStyle
 res0: spells.AnsiModule#AnsiStyle = Red // printed in red
+
+scala> "Untouched".toAnsiStyle
+res1: spells.AnsiModule#AnsiStyle = sample // printed in regular terminal color
 ```
 
 The list of all the ansi escape codes can be found [here](http://ascii-table.com/ansi-escape-sequences.php).
