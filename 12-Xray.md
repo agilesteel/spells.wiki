@@ -149,20 +149,20 @@ object Main extends App with spells.Spells {
     println(report.withAdditionalContent(additionalContent).rendered)
   }
 
-  "Hello World!".xray
+  "Hello World!".xray("Look at the 3rd line")
 }
 ```
 
 ```
 -------------------------------------------------------------
-                            X-Ray
+                    Look at the 3rd line
 -------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 19:21:16.936 +0100 CET
-Duration | 13928 nanoseconds
-Machine  | ESP/192.168.178.21 // additional content
+DateTime | Saturday, December 26, 2015 19:23:41.314 +0100 CET
+Duration | 8064 nanoseconds
+Machine  | ESP/192.168.178.21
 Location | Main$.delayedEndpoint$Main$1(Main.scala:12)
 HashCode | -969099747
-Thread   | Thread[run-main-b,5,run-main-group-b]
+Thread   | Thread[run-main-e,5,run-main-group-e]
 Type     | java.lang.String
 -------------------------------------------------------------
 Value    | Hello World!
