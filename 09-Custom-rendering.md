@@ -1,6 +1,15 @@
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/10-StringOps)
 
-In the [CustomRenderingModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FCustomRenderingModule.scala) spells defines a `trait CustomRendering` with a single unimplemented method `rendered`. There are quite a few implementations of `CustomRendering` all over spells and they are sometimes used as _type class_ instances. Here are a few examples:
+In the [CustomRenderingModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FCustomRenderingModule.scala) spells defines a `trait CustomRendering` with a single unimplemented method `rendered`. It is fairly straightforward to implement:
+
+```scala
+implicit class NodeOps(node: => xml.Node) extends CustomRendering {
+  def rendered(implicit availableWidthInCharacters: spells.StringOpsModule#AvailableWidthInCharacters = SpellsConfig.terminal.WidthInCharacters.value): String =
+    new scala.xml.PrettyPrinter(availableWidthInCharacters, step = 2) format node
+}
+```
+
+There are quite a few implementations of `CustomRendering` all over spells and they are sometimes used as _type class_ instances. Here are a few examples:
 
 ```scala
 scala> println(61.minutes.toString) // scala.concurrent.duration.FiniteDuration
