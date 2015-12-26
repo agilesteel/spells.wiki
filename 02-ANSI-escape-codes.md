@@ -10,7 +10,7 @@ res0: spells.AnsiModule#AnsiStyle = stylesample
 The `toAnsiStyle` factory understands human readable styles (in capital camel case) as well, like:
 ```scala
 scala> "Red".toAnsiStyle
-res0: spells.AnsiModule#AnsiStyle = Red
+res0: spells.AnsiModule#AnsiStyle = Red // printed in red
 ```
 
 Notice how spells attempts to provide a sample of the given style.
@@ -19,12 +19,12 @@ Spells provides a few codes out of the box:
 
 ```scala
 scala> AnsiStyle.Green
-res0: spells.AnsiModule#AnsiStyle = Green
+res0: spells.AnsiModule#AnsiStyle = Green // printed in green
 
 scala> AnsiStyle.Random
-res1: spells.AnsiModule#AnsiStyle = Yellow
+res1: spells.AnsiModule#AnsiStyle = Yellow // printed in yellow
 
-scala> AnsiStyle.All
+scala> AnsiStyle.All // each style is printed in its respective color
 res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(Black, ..., Yellow)
 ```
 
