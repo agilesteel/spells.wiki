@@ -1,3 +1,5 @@
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/07-Measuring-the-execution-time) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/09-Custom-rendering)
+
 In the [HumanRenderingModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FHumanRenderingModule.scala) spells defines utilities for rendering measurements in a way which is better suited for the human eye (so far, only duration is supported):
 
 ```scala
