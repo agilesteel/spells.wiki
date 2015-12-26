@@ -6,8 +6,6 @@ Hello
 World!
 ```
 
-The default value for `availableWidthInCharacters` can be found in the [reference.conf](https://github.com/agilesteel/spells/blob/master/src/main/resources/reference.conf) file and the [Configuration](https://github.com/agilesteel/spells/wiki/Configuration) page shows how to retrieve it programmatically.
-
 ```scala
 scala> println("Hello World!".wrappedOnSpaces)
 Hello World!
