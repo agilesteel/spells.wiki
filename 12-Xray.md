@@ -30,6 +30,8 @@ The implementation of `xrayed` is fairly straightforward. The rendering of the `
 * the location (the `StackTraceElement`) is clickable in an IDE
 * many things, like styles, visibility of keys or short (still clickable!) `StackTraceElement`s are configurable ([read more](https://github.com/agilesteel/spells/wiki/Configuration))
 * it is possible to add your own content to an `XrayReport` by calling `withAdditionalContent` on it, which creates another instance of the `XrayReport`
+* the lines are wrapped at a configurable width
+* the leftovers of the available width is passed as an argument to the underlying `CustomRendering`, so that it can take advantage of it ([see example](https://github.com/agilesteel/spells/blob/master/src/main/scala/spells/TraversableOpsModule.scala))
 
 Since `xrayed` uses [TypeTags](http://docs.scala-lang.org/overviews/reflection/typetags-manifests.html) it is fairly easy to construct a situation where a `TypeTag` is not in scope and thus `xrayed` will not compile:
 
