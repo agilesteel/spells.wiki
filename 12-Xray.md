@@ -10,7 +10,7 @@ object Main extends App with spells.Spells {
 
 ```scala
 -------------------------------------------------------------
-                            X-Ray
+                            X-Ray // printed in green
 -------------------------------------------------------------
 DateTime | Saturday, December 26, 2015 17:00:49.059 +0100 CET
 Duration | 27856 nanoseconds
@@ -20,7 +20,7 @@ Thread   | Thread[run-main-1,5,run-main-group-1]
 Class    | java.lang.Integer
 Type     | Int
 -------------------------------------------------------------
-Value    | 1337
+Value    | 1337 // printed in magenta
 -------------------------------------------------------------
 ```
 
