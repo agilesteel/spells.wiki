@@ -1,8 +1,8 @@
 Spells started as a tiny util library, which was concentrating on [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code)s, which is why they are used all over the library. In fact, the bigger part of spells provdes utilities for the terminal. Spells is thus rather useful at devtime instead of in production. The core abstraction is called `AnsiStyle`, defined in the [AnsiModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnsiModule.scala). Every String can be converted into an `AnsiStyle` like this:
 
 ```scala
-scala> "my awesome style".toAnsiStyle
-res0: spells.AnsiModule#AnsiStyle = my awesome stylesample
+scala> "style".toAnsiStyle
+res0: spells.AnsiModule#AnsiStyle = stylesample
 ```
 
 The `toAnsiStyle` factory understands human readable styles (in capital camel case) as well, like:
