@@ -1,3 +1,5 @@
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/10-StringOps)
+
 In the [CustomRenderingModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FCustomRenderingModule.scala) spells defines a `trait CustomRendering` with a single unimplemented method `rendered`. There are quite a few implementations of `CustomRendering` all over spells and they are sometimes used as _type class_ instances. Here are a few examples:
 
 ```scala
