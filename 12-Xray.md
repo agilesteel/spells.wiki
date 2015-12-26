@@ -169,4 +169,47 @@ Value    | Hello World!
 -------------------------------------------------------------
 ```
 
+### XrayIf
+
+Yet another DSL provided out of the box is `xrayIf`:
+
+```scala
+object Main extends App with spells.Spells {
+  def fetchTheAnswer(): Int = {
+    Thread.sleep(3000)
+
+    42
+  }
+
+  import scala.concurrent.duration._
+
+  println(java.util.Calendar.getInstance.rendered)
+  fetchTheAnswer.xrayIf(_.duration < 3.seconds)
+  println(java.util.Calendar.getInstance.rendered)
+
+  fetchTheAnswer.xrayIf(_.duration < 4.seconds)
+}
+```
+
+```
+[info] Running Main
+Saturday, December 26, 2015 19:50:54.191 +0100 CET
+Saturday, December 26, 2015 19:50:57.201 +0100 CET
+-------------------------------------------------------------
+                            X-Ray
+-------------------------------------------------------------
+DateTime | Saturday, December 26, 2015 19:50:57.202 +0100 CET
+Duration | 3 seconds 230912 nanoseconds
+Location | Main$.delayedEndpoint$Main$1(Main.scala:14)
+HashCode | 42
+Thread   | Thread[run-main-1a,5,run-main-group-1a]
+Class    | java.lang.Integer
+Type     | Int
+-------------------------------------------------------------
+Value    | 42
+-------------------------------------------------------------
+```
+
+Note, that the expression is always evaluated, it is the side effect that is controlled by the `xrayIf` DSL.
+
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
