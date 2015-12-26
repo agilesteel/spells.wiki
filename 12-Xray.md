@@ -74,7 +74,7 @@ This means, that `xray` can be called on any expression and it will simply be ev
 object Main extends App with spells.Spells {
   import scala.concurrent.duration._
 
-  val result: Map[Int, Duration] = (59 to 61).xray.map(i => i -> i.minutes).xray.toMap.xray
+  val result: Map[Int, Duration] = (23 to 25).xray.map(i => i -> i.hours).xray.toMap.xray
 }
 ``` 
 
@@ -82,53 +82,53 @@ object Main extends App with spells.Spells {
 ----------------------------------------------------------------------
                                 X-Ray
 ----------------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 18:58:31.911 +0100 CET
-Duration | 47649 nanoseconds
+DateTime | Saturday, December 26, 2015 19:02:30.973 +0100 CET
+Duration | 39218 nanoseconds
 Location | Main$$anonfun$1$$anonfun$2.apply(Main.scala:4)
-HashCode | 759605598
-Thread   | Thread[run-main-4,5,run-main-group-4]
+HashCode | 1277613390
+Thread   | Thread[run-main-5,5,run-main-group-5]
 Class    | scala.collection.immutable.Range$Inclusive
 Type     | scala.collection.immutable.Range.Inclusive
 ----------------------------------------------------------------------
 Value    | scala.collection.immutable.IndexedSeq[Int] with 3 elements:
          |
-         | 0 | 59
-         | 1 | 60
-         | 2 | 61
+         | 0 | 23
+         | 1 | 24
+         | 2 | 25
 ----------------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------------
                                                       X-Ray
 ------------------------------------------------------------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 18:58:31.910 +0100 CET
-Duration | 112 milliseconds 464814 nanoseconds
+DateTime | Saturday, December 26, 2015 19:02:30.972 +0100 CET
+Duration | 80 milliseconds 77850 nanoseconds
 Location | Main$$anonfun$1.apply(Main.scala:4)
-HashCode | -117024892
-Thread   | Thread[run-main-4,5,run-main-group-4]
+HashCode | 883412118
+Thread   | Thread[run-main-5,5,run-main-group-5]
 Class    | scala.collection.immutable.Vector
 Type     | scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)]
 ------------------------------------------------------------------------------------------------------------------
 Value    | scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)] with 3 elements:
          |
-         | 0 | 59 -> 59 minutes
-         | 1 | 60 -> 1 hour
-         | 2 | 61 -> 1 hour 1 minute
+         | 0 | 23 -> 23 hours
+         | 1 | 24 -> 1 day
+         | 2 | 25 -> 1 day 1 hour
 ------------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------
                                                  X-Ray
 --------------------------------------------------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 18:58:31.909 +0100 CET
-Duration | 206 milliseconds 724284 nanoseconds
+DateTime | Saturday, December 26, 2015 19:02:30.971 +0100 CET
+Duration | 143 milliseconds 100882 nanoseconds
 Location | Main$.delayedEndpoint$Main$1(Main.scala:4)
-HashCode | 1017960902
-Thread   | Thread[run-main-4,5,run-main-group-4]
+HashCode | 580131331
+Thread   | Thread[run-main-5,5,run-main-group-5]
 Class    | scala.collection.immutable.Map$Map3
 Type     | scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration]
 --------------------------------------------------------------------------------------------------------
 Value    | scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration] with 3 elements:
          |
-         | 0 | 59 -> 59 minutes
-         | 1 | 60 -> 1 hour
-         | 2 | 61 -> 1 hour 1 minute
+         | 0 | 23 -> 23 hours
+         | 1 | 24 -> 1 day
+         | 2 | 25 -> 1 day 1 hour
 --------------------------------------------------------------------------------------------------------
 ```
 
