@@ -7,8 +7,8 @@ res0: spells.AnsiModule#AnsiStyle = my awesome stylesample
 
 The `toAnsiStyle` factory understands human readable styles (in capital camel case) as well, like:
 ```scala
-scala> "Red".toAnsiStyle // this makes more sense in a terminal, I promise :)
-res0: spells.AnsiModule#AnsiStyle = sample
+scala> "Red".toAnsiStyle
+res0: spells.AnsiModule#AnsiStyle = Red
 ```
 
 Notice how spells attempts to provide a sample of the given style.
@@ -16,14 +16,14 @@ The list of all the ansi escape codes can be found [here](http://ascii-table.com
 Spells provides a few codes out of the box:
 
 ```scala
-scala> AnsiStyle.Green // this makes more sense in a terminal, I promise :)
-res0: spells.AnsiModule#AnsiStyle = sample
+scala> AnsiStyle.Green
+res0: spells.AnsiModule#AnsiStyle = Green
 
-scala> AnsiStyle.Random // this makes more sense in a terminal, I promise :)
-res1: spells.AnsiModule#AnsiStyle = sample
+scala> AnsiStyle.Random
+res1: spells.AnsiModule#AnsiStyle = Yellow
 
-scala> AnsiStyle.All // this makes more sense in a terminal, I promise :)
-res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(sample, ..., sample)
+scala> AnsiStyle.All
+res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(Black, ..., Yellow)
 ```
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/01-Getting-started) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/03-Using-styles)
