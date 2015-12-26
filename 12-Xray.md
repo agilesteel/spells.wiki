@@ -29,5 +29,6 @@ The implementation of `xrayed` is fairly straightforward. The rendering of the `
 * if type == class, the class is omitted
 * the location (the `StackTraceElement`) is clickable in an IDE
 * many things, like styles, visibility of keys or short (still clickable!) `StackTraceElement`s are configurable ([read more](https://github.com/agilesteel/spells/wiki/Configuration))
+* it is possible to add your own content to an `XrayReport` by calling `withAdditionalContent` on it, which creates another instance of the `XrayReport`
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
