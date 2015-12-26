@@ -1,3 +1,5 @@
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/01-Getting-started) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/03-Using-styles)
+
 Spells started as a tiny util library, which was concentrating on [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code)s, which is why they are used all over the library and treated as first class citizens. In fact, the bigger part of spells provides utilities for the terminal. Spells is thus rather useful at devtime instead of in production. The core abstraction is called `AnsiStyle`, defined in the [AnsiModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnsiModule.scala). Every String can be converted into an `AnsiStyle` like this:
 
 ```scala
