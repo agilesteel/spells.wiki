@@ -1,5 +1,27 @@
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
 
-In the [XrayModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FXrayModule.scala) spells defines
+In the [XrayModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FXrayModule.scala) spells defines the method `xrayed` which analyses a given expression and produces an instance of `XrayReport`:
+
+```scala
+object Main extends App with spells.Spells {
+  println(xrayed(1337).rendered)
+}
+```
+
+```scala
+-------------------------------------------------------------
+                            X-Ray
+-------------------------------------------------------------
+DateTime | Saturday, December 26, 2015 17:00:49.059 +0100 CET
+Duration | 27856 nanoseconds
+Location | Main$.delayedEndpoint$Main$1(Main.scala:2)
+HashCode | 1337
+Thread   | Thread[run-main-1,5,run-main-group-1]
+Class    | java.lang.Integer
+Type     | Int
+-------------------------------------------------------------
+Value    | 1337
+-------------------------------------------------------------
+```
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
