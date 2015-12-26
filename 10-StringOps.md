@@ -1,7 +1,7 @@
 In the [StringOpsModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStringOpsModule.scala) spells defines utilities for `String`s:
 
 ```scala
-scala> println("Hello World!".wrappedOnSpaces(4))
+scala> println("Hello World!".wrappedOnSpaces(availableWidthInCharacters = 4))
 Hello
 World!
 ```
