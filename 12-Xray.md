@@ -27,7 +27,7 @@ Value    | 1337 // printed in magenta
 The implementation of `xrayed` is fairly straightforward. The rendering of the `XrayReport`, on the other hand requires further documentation:
 * the value of the expression is rendered using its respective `CustomRendering` implementation if there is an implicit one in scope
 * if type == class, the class is omitted
-* location is (the `StackTraceElement`) is clickable in an IDE
+* the location (the `StackTraceElement`) is clickable in an IDE
 * many things, like styles, or ignoring keys or short (still clickable!) `StackTraceElement`s are configurable ([read more](https://github.com/agilesteel/spells/wiki/Configuration))
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
