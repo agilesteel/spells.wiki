@@ -1,7 +1,5 @@
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
 
-# Xray
-
 In the [XrayModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FXrayModule.scala) spells defines the method `xrayed` which analyses a given expression and produces an instance of `XrayReport`, which implements `CustomRendering` ([read more](https://github.com/agilesteel/spells/wiki/09-Custom-rendering)):
 
 ```scala
@@ -60,6 +58,78 @@ method: [T](value: T)spells.XrayModule#XrayReport[T]
 
 :fire: `xray` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541), which I have yet to reproduce and either fix of work around.
 
-# Xray DSL
+### Xray DSL
+
+The `xrayed` method by itself was designed to be useful primarily for library authors who would wrap it in a nice DSL and make it convenient to use for everyone else. In fact, if you are not considering to write a library around spells you will most likely never see calls to `xrayed`. You will see calls to `xray` instead. The simplified signature for `xray` looks like this:
+
+```scala
+implicit class Xray[T] {
+  def xray(expression: => T): T = ...
+}
+```
+
+This means, that `xray` can be called on any expression and it will simply be evaluated. Put a `T` in and a `T` comes out, pretty much like `identity`. You may thus dissect your expressions with `xray` and your code will still compile and have the same semantics!  What `xray` does behind the scenes is side effecting the `XrayReport` (by default it just prints the rendered version of it to the console):
+
+```scala
+object Main extends App with spells.Spells {
+  import scala.concurrent.duration._
+
+  val result: Map[Int, Duration] = (59 to 61).xray.map(i => i -> i.minutes).xray.toMap.xray
+}
+``` 
+
+```
+----------------------------------------------------------------------
+                                X-Ray
+----------------------------------------------------------------------
+DateTime | Saturday, December 26, 2015 18:58:31.911 +0100 CET
+Duration | 47649 nanoseconds
+Location | Main$$anonfun$1$$anonfun$2.apply(Main.scala:4)
+HashCode | 759605598
+Thread   | Thread[run-main-4,5,run-main-group-4]
+Class    | scala.collection.immutable.Range$Inclusive
+Type     | scala.collection.immutable.Range.Inclusive
+----------------------------------------------------------------------
+Value    | scala.collection.immutable.IndexedSeq[Int] with 3 elements:
+         |
+         | 0 | 59
+         | 1 | 60
+         | 2 | 61
+----------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+                                                      X-Ray
+------------------------------------------------------------------------------------------------------------------
+DateTime | Saturday, December 26, 2015 18:58:31.910 +0100 CET
+Duration | 112 milliseconds 464814 nanoseconds
+Location | Main$$anonfun$1.apply(Main.scala:4)
+HashCode | -117024892
+Thread   | Thread[run-main-4,5,run-main-group-4]
+Class    | scala.collection.immutable.Vector
+Type     | scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)]
+------------------------------------------------------------------------------------------------------------------
+Value    | scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)] with 3 elements:
+         |
+         | 0 | 59 -> 59 minutes
+         | 1 | 60 -> 1 hour
+         | 2 | 61 -> 1 hour 1 minute
+------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------
+                                                 X-Ray
+--------------------------------------------------------------------------------------------------------
+DateTime | Saturday, December 26, 2015 18:58:31.909 +0100 CET
+Duration | 206 milliseconds 724284 nanoseconds
+Location | Main$.delayedEndpoint$Main$1(Main.scala:4)
+HashCode | 1017960902
+Thread   | Thread[run-main-4,5,run-main-group-4]
+Class    | scala.collection.immutable.Map$Map3
+Type     | scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration]
+--------------------------------------------------------------------------------------------------------
+Value    | scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration] with 3 elements:
+         |
+         | 0 | 59 -> 59 minutes
+         | 1 | 60 -> 1 hour
+         | 2 | 61 -> 1 hour 1 minute
+--------------------------------------------------------------------------------------------------------
+```
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
