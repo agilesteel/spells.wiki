@@ -1,3 +1,5 @@
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/09-Custom-rendering) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/11-AnyOps)
+
 In the [StringOpsModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStringOpsModule.scala) spells defines utilities for `String`s:
 
 ```scala
