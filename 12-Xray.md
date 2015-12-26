@@ -171,7 +171,7 @@ Value    | Hello World!
 
 ### XrayIf
 
-Yet another DSL provided out of the box is `xrayIf`:
+Yet another DSL provided out of the box is `xrayIf`, which controls weather the side effect should be executed or not:
 
 ```scala
 object Main extends App with spells.Spells {
@@ -210,6 +210,6 @@ Value    | 42
 -------------------------------------------------------------
 ```
 
-Note, that the expression is always evaluated, it is the side effect that is controlled by the `xrayIf` DSL.
+Note, that the expression is evaluated regardless of the condition.
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
