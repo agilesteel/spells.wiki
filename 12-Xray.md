@@ -135,4 +135,38 @@ Value    | scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDu
 --------------------------------------------------------------------------------------------------------
 ```
 
+The side effect can be replaced and globally injected:
+
+```scala
+object Main extends App with spells.Spells {
+  implicit def customXrayMonitor(report: spells.XrayModule#XrayReport[_]): Unit = {
+    // store XrayReport to the database here for example
+
+    val additionalContent: Vector[(String, String)] = Vector(
+      "Machine" -> java.net.InetAddress.getLocalHost.toString
+    )
+
+    println(report.withAdditionalContent(additionalContent).rendered)
+  }
+
+  "Hello World!".xray
+}
+```
+
+```
+-------------------------------------------------------------
+                            X-Ray
+-------------------------------------------------------------
+DateTime | Saturday, December 26, 2015 19:21:16.936 +0100 CET
+Duration | 13928 nanoseconds
+Machine  | ESP/192.168.178.21 // additional content
+Location | Main$.delayedEndpoint$Main$1(Main.scala:12)
+HashCode | -969099747
+Thread   | Thread[run-main-b,5,run-main-group-b]
+Type     | java.lang.String
+-------------------------------------------------------------
+Value    | Hello World!
+-------------------------------------------------------------
+```
+
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/Configuration)
