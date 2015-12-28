@@ -60,7 +60,7 @@ method: [T](value: T)(implicit evidence$1: reflect.runtime.universe.TypeTag[T])s
 
 :fire: `xrayed` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayedWeak` as a workaround.
 
-This is how spells obtains the location btw:
+This is how spells obtains the location btw (use `.rendered` in conjunction with the [configuration](https://github.com/agilesteel/spells/wiki/Configuration) to get a short `StackTraceElement`):
 ```scala
 1 | object Main extends App with spells.Spells {
 2 |   println(currentLineStackTraceElement)
