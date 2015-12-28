@@ -1,1 +1,1 @@
-Welcome to the spells wiki!
+Spells started as a tiny util library, which was concentrating on [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code)s. Over time it evolved into a set of tools that are rather useful at devtime instead of in production, simply due to the fact, that these tools delivery mechanism remained to be the terminal.
