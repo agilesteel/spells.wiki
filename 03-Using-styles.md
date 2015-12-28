@@ -15,7 +15,7 @@ scala> 1337.cyan
 res0: String = 1337
 ```
 
-These tools are very convenient to use, but their convenience comes at a price: the styles override each other:
+These tools are very convenient to use, but their convenience comes at a price - the styles override each other:
 
 ```scala
 scala> "example".green.yellow
