@@ -1,6 +1,6 @@
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/03-Using-styles) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/05-Staying-on-the-current-line)
 
-In the [StylePrintModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStylePrintModule.scala) spells shadows\* methods `print` and `println`, originally defined in [scala.Predef](http://www.scala-lang.org/api/current/index.html#scala.Predef$). These methods merely wrap their respective inputs in a call to `styled` ([read more](https://github.com/agilesteel/spells/wiki/03-Using-styles)) before delegating to [scala.Console](http://www.scala-lang.org/api/current/index.html#scala.Console$), which [scala.Predef](http://www.scala-lang.org/api/current/index.html#scala.Predef$) used to do:
+In the [StylePrintModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStylePrintModule.scala) spells shadows\* methods `print` and `println`, originally defined in [scala.Predef](http://www.scala-lang.org/api/current/index.html#scala.Predef$). These methods merely wrap their respective inputs in a call to `styled` ([read more](https://github.com/agilesteel/spells/wiki/03-Using-styles)) before delegating to [scala.Console](http://www.scala-lang.org/api/current/index.html#scala.Console$), which [scala.Predef](http://www.scala-lang.org/api/current/index.html#scala.Predef$) would have done:
 
 ```scala
 def println(input: Any = "")(implicit style: AnsiModule#AnsiStyle = AnsiStyle.Reset) = 
