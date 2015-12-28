@@ -198,6 +198,7 @@ object Main extends App with spells.Spells {
 ```
 [info] Running Main
 Saturday, December 26, 2015 19:50:54.191 +0100 CET
+// No Xray here
 Saturday, December 26, 2015 19:50:57.201 +0100 CET
 -------------------------------------------------------------
                             X-Ray
