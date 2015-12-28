@@ -58,7 +58,7 @@ scala> def method[T](value: T): spells.XrayModule#XrayReport[T] = xrayedWeak(val
 method: [T](value: T)spells.XrayModule#XrayReport[T]
 ```
 
-:fire: `xray` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayWeak` as a workaround.
+:fire: `xrayed` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayedWeak` as a workaround.
 
 ### Xray DSL
 
@@ -211,5 +211,7 @@ Value    | 42
 ```
 
 Note, that the expression is evaluated regardless of the condition.
+
+:fire: `xray` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayWeak` as a workaround.
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps)
