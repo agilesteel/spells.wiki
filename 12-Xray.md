@@ -43,7 +43,12 @@ Error occurred in an application involving default arguments.
                                                                         ^
 ```
 
-In this case either ask the compiler to provide a `TypeTag` or use `xrayedWeak` instead:
+In this case either use `xrayedWeak` instead or ask the compiler to provide a `TypeTag`:
+
+```scala
+scala> def method[T](value: T): spells.XrayModule#XrayReport[T] = xrayedWeak(value)
+method: [T](value: T)spells.XrayModule#XrayReport[T]
+```
 
 ```scala
 scala> import scala.reflect.runtime.universe._
@@ -51,11 +56,6 @@ import scala.reflect.runtime.universe._
 
 scala> def method[T: TypeTag](value: T): spells.XrayModule#XrayReport[T] = xrayed(value)
 method: [T](value: T)(implicit evidence$1: reflect.runtime.universe.TypeTag[T])spells.XrayModule#XrayReport[T]
-```
-
-```scala
-scala> def method[T](value: T): spells.XrayModule#XrayReport[T] = xrayedWeak(value)
-method: [T](value: T)spells.XrayModule#XrayReport[T]
 ```
 
 :fire: `xrayed` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayedWeak` as a workaround.
