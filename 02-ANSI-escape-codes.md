@@ -35,7 +35,7 @@ scala> AnsiStyle.Random
 res1: spells.AnsiModule#AnsiStyle = Yellow // printed in yellow
 
 scala> AnsiStyle.All // each style is printed in its respective color
-res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(Black, ..., Yellow)
+res2: scala.Vector[spells.AnsiModule#AnsiStyle] = Vector(Black, Blue, ..., White, Yellow)
 ```
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/01-Getting-started) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/03-Using-styles)
