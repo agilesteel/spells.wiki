@@ -60,6 +60,16 @@ method: [T](value: T)(implicit evidence$1: reflect.runtime.universe.TypeTag[T])s
 
 :fire: `xrayed` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayedWeak` as a workaround.
 
+This is how spells obtains the location btw:
+```scala
+1 | object Main extends App with spells.Spells {
+2 |   println(currentLineStackTraceElement)
+3 | }
+```
+
+```
+Main$.delayedEndpoint$Main$1(Main.scala:2)
+```
 ### Xray DSL
 
 The `xrayed` method by itself was designed to be useful primarily for library authors who would wrap it in a nice DSL and make it convenient to use for everyone else. In fact, if you are not considering to write a library around spells you will most likely never see calls to `xrayed`. You will see calls to `xray` instead. The simplified signature for `xray` looks like this:
