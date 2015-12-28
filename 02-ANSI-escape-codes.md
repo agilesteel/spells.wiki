@@ -24,7 +24,7 @@ scala> "Untouched".toAnsiStyle
 res1: spells.AnsiModule#AnsiStyle = sample // printed in regular terminal color
 ```
 
-The list of all the ansi escape codes can be found [here](http://ascii-table.com/ansi-escape-sequences.php).
+The list of all the ANSI escape codes can be found [here](http://ascii-table.com/ansi-escape-sequences.php).
 Spells provides a few codes out of the box:
 
 ```scala
