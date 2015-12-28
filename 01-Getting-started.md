@@ -60,6 +60,6 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
     import PartialSpells._
     ```
 
-Note: all examples in the wiki assume seamless DI with implicit usage, unless explicitly stated otherwise.
+Note: all examples in the wiki assume seamless DI with implicit usage, unless stated otherwise.
 
 [:arrow_right:](https://github.com/agilesteel/spells/wiki/02-ANSI-escape-codes)
