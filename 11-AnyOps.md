@@ -1,6 +1,6 @@
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/10-StringOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/12-Xray)
 
-In the [AnyOpsModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStringOpsModule.scala) spells defines utilities for `Any`:
+In the [AnyOpsModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnyOpsModule.scala) spells defines utilities for `Any`:
 
 ```scala
 scala> class `One + Two`
