@@ -41,7 +41,7 @@ Friday, December 25, 2015 20:21:18.007 +0100 CET
 scala> println(new Exception().toString)
 java.lang.Exception
 
-scala> println(new Excception().rendered) // printed in red
+scala> println(new Excception().rendered) // FULL stack trace printed in red
 java.lang.Exception
      at $line20.$read$$iw$$iw$$iw$$iw$$iw$$iw$$iw$$iw$.<init>(<console>:21)
      at $line20.$read$$iw$$iw$$iw$$iw$$iw$$iw$$iw$$iw$.<clinit>(<console>)
