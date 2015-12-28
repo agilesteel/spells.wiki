@@ -184,10 +184,14 @@ object Main extends App with spells.Spells {
   import scala.concurrent.duration._
 
   println(java.util.Calendar.getInstance.rendered)
+
   fetchTheAnswer.xrayIf(_.duration < 3.seconds)
+
   println(java.util.Calendar.getInstance.rendered)
 
   fetchTheAnswer.xrayIf(_.duration < 4.seconds)
+
+  println(java.util.Calendar.getInstance.rendered)
 }
 ```
 
@@ -208,9 +212,10 @@ Type     | Int
 -------------------------------------------------------------
 Value    | 42
 -------------------------------------------------------------
+Saturday, December 26, 2015 19:51:00.231 +0100 CET
 ```
 
-Note, that the expression is evaluated regardless of the condition.
+Note: the expression is evaluated regardless of the condition.
 
 :fire: `xray` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayWeak` as a workaround.
 
