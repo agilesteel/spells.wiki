@@ -1,4 +1,4 @@
-[:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps)
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/13-ThrowableOps)
 
 In the [XrayModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FXrayModule.scala) spells defines the method `xrayed` which analyses a given expression and produces an instance of `XrayReport`, which implements `CustomRendering` ([read more](https://github.com/agilesteel/spells/wiki/09-Custom-rendering)):
 
@@ -230,4 +230,4 @@ Note: the expression is evaluated regardless of the condition.
 
 :fire: `xray` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541). Use `xrayWeak` as a workaround.
 
-[:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps)
+[:arrow_left:](https://github.com/agilesteel/spells/wiki/11-AnyOps) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/13-ThrowableOps)
