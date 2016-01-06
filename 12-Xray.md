@@ -28,7 +28,7 @@ The implementation of `xrayed` is fairly straightforward. The rendering of the `
 * the value of the expression is rendered using its respective `CustomRendering` implementation if there is a respective [view](http://docs.scala-lang.org/tutorials/FAQ/context-and-view-bounds.html) in scope
 * if type == class, the class is omitted
 * the location (the `StackTraceElement`) is clickable in an IDE
-* many things, like styles, visibility of keys or short (still clickable!) `StackTraceElement`s are configurable ([read more](https://github.com/agilesteel/spells/wiki/Configuration))
+* many things, like styles, visibility of keys or short (still clickable!) `StackTraceElement`s are [configurable](https://github.com/agilesteel/spells/wiki/Configuration)
 * it is possible to add your own content to an `XrayReport` by calling `withAdditionalContent` on it, which creates another instance of the `XrayReport`
 * the lines are wrapped at a configurable width
 * the leftovers of the available width are passed as an argument to the underlying `CustomRendering`, so that it can take advantage of it ([see example](https://github.com/agilesteel/spells/blob/master/src/main/scala/spells/TraversableOpsModule.scala))
