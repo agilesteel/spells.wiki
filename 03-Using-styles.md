@@ -1,7 +1,7 @@
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/02-ANSI-escape-codes) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/04-Printing-to-the-console)
 
-Spells provides an implicit conversion from `Any` to `AnsiString`, defined in the [AnsiModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnsiModule.scala), which in turn provides a method called `in`, which expects an instance of `AnsiModule#AnsiStyle` as its argument
-and returns a `String` produced by the `toString` method called on `Any` wrapped in the given style. This means that `in` can be called on any type:
+Spells provides an implicit conversion from `Any` to `AnsiString`, defined in the [AnsiModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FAnsiModule.scala), which in turn provides a method called `in`. The `in` method expects an instance of `AnsiModule#AnsiStyle` as its argument
+and returns a `String` produced by the `toString` of `Any` wrapped in the given style. This means that `in` can be called on any type:
 
 ```scala
 scala> 1337 in Cyan
