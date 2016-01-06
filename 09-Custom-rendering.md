@@ -11,7 +11,7 @@ implicit class NodeOps(node: => xml.Node) extends CustomRendering {
 
 :fire: `CustomRendering` is haunted by [this issue](https://issues.scala-lang.org/browse/SI-8541) and I don't have a workaround yet :pensive:
 
-There are quite a few implementations of `CustomRendering` all over spells and they are sometimes used as _type class_ instances. Here are a few examples:
+Spells contains quite a few implementations of `CustomRendering`, which are sometimes used as _type class_ instances. Here are a few examples:
 
 ```scala
 scala> println(61.minutes.toString) // scala.concurrent.duration.FiniteDuration
