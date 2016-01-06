@@ -14,7 +14,7 @@ scala> println("yellow " + "green".green + " yellow")(AnsiStyle.Yellow)
 yellow green yellow
 ```
 
-Spells also defines the method `printerr`, which looks like this:
+The [StylePrintModule](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FStylePrintModule.scala) also defines the method `printerr`, which looks like this:
 
 ```scala
 def printerr(error: Any): Unit = Console.err.println(erred(error))
