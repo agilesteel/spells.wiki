@@ -4,7 +4,7 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
 
 ## Dependency Injection (DI)
 
-1. Seamless (100% trust)(recommended)
+1. Seamless (100% embracement)(recommended)
 
     ```scala
     package com
@@ -14,13 +14,13 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
     package object company extends Spells
     ```
 
-2. Transparent (50% trust)
+2. Transparent (50% embracement)
 
     ```scala
     private object Spells extends spells.Spells
     ```
 
-3. Partial (0% trust) ([read more](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FSpells.scala))
+3. Partial (0% embracement) ([read more](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FSpells.scala))
 
     ```scala
     private object PartialSpells extends spells.A with spells.B with spells.C
