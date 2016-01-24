@@ -1,0 +1,1 @@
+The defaults can be found in the [reference.conf](https://github.com/agilesteel/spells/blob/master/src/main/resources/reference.conf) file and the [Configuration](https://github.com/agilesteel/spells/wiki/Configuration) wiki page shows how to override as well as retrieve them programmatically.
