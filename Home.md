@@ -18,5 +18,5 @@ libraryDependencies += "com.github.agilesteel" %% "spells" % "2.0.0-SNAPSHOT"
 
 ### Requirements
 
-* [Java 8](http://java.com/en/download/index.jsp) or greater
+* [Java 7](http://java.com/en/download/index.jsp) or greater
 * [SBT 0.13.9](http://www.scala-sbt.org/) or greater if you want to build from source
