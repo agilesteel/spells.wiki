@@ -20,7 +20,7 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
     private object Spells extends spells.Spells
     ```
 
-3. Partial (0% embracement) ([read more](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FSpells.scala))
+3. Partial (less than 50% embracement) ([read more](https://github.com/agilesteel/spells/blob/master/src%2Fmain%2Fscala%2Fspells%2FSpells.scala))
 
     ```scala
     private object PartialSpells extends spells.A with spells.B with spells.C
