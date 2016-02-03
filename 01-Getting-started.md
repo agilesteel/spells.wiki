@@ -28,7 +28,7 @@ Spells itself does not provide an "all you can eat" `object`, it provides a `tra
 
 ## Usage
 
-1. Seamless implicit usage (requires seamless DI and a company wide style guide related to packages and imports)(recommended)
+1. Seamless implicit usage (requires seamless DI and a company-wide style guide related to packages and imports)(recommended)
 
     ```scala
     package com.company
