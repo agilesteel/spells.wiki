@@ -24,7 +24,7 @@ scala> "example".green.yellow
 res0: String = example // in a terminal this would be yellow
 ```
 
-This behavior is very unfortunate, because in some cases you do not have control over the value you are about to apply a style to:
+This behavior is very unfortunate because in some cases you do not have control over the value you are about to apply a style to:
 
 ```scala
 scala> val id = 4711
@@ -33,11 +33,11 @@ id: Int = 4711
 scala> val message = s"The id: ${id.green} is very important to me."
 message: String = The id: 4711 is very important to me. // only 4711 is green
 
-scala> message.cyan // 'message' already contains an ansi code!
+scala> message.cyan // 'message' already contains an ANSI code!
 res0: String = The id: 4711 is very important to me. // the whole String is cyan now
 ```
 
-Fortunately spells provides a solution in the form of a method called `styled`:
+Fortunately, spells provides a solution in the form of a method called `styled`:
 
 ```scala
 scala> styled(message)(Cyan) // the green style is preserved
