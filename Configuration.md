@@ -2,7 +2,7 @@ Spells uses [typesafe's config library](https://github.com/typesafehub/config). 
 
 The fallback chain is thus as follows: `.spells.conf` :arrow_right: `application.conf` :arrow_right: `reference.conf`.
 
-It is possible to access the configuration values programmatically:
+It is possible to access the configuration values programmatically, by replacing `spells` with `SpellsConfig`:
 
 ```
 spells {
