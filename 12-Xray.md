@@ -24,14 +24,14 @@ Value    | 1337 // printed in magenta
 -------------------------------------------------------------
 ```
 
-The implementation of `xrayed` is fairly straightforward. The rendering of the `XrayReport`, on the other hand requires further documentation:
+The implementation of `xrayed` is fairly straightforward. The rendering of the `XrayReport`, on the other hand, requires further documentation:
 * the value of the expression is rendered using its respective `CustomRendering` implementation if there is a respective [view](http://docs.scala-lang.org/tutorials/FAQ/context-and-view-bounds.html) in scope
 * if type == class, the class is omitted
 * the location (the `StackTraceElement`) is clickable in an IDE
 * many things, like styles, visibility of keys or short `StackTraceElement`s are [configurable](https://github.com/agilesteel/spells/wiki/Configuration)
 * it is possible to add your own content to an `XrayReport` by calling `withAdditionalContent` on it, which creates another instance of the `XrayReport`
 * the lines are wrapped at a [configurable](https://github.com/agilesteel/spells/wiki/Configuration) width
-* the leftovers of the available width are passed as an argument to the underlying `CustomRendering`, so that it can take advantage of it ([see example](https://github.com/agilesteel/spells/blob/master/src/main/scala/spells/TraversableOpsModule.scala))
+* the leftovers of the available width are passed as an argument to the underlying `CustomRendering` so that it can take advantage of it ([see example](https://github.com/agilesteel/spells/blob/master/src/main/scala/spells/TraversableOpsModule.scala))
 
 Since `xrayed` uses [TypeTags](http://docs.scala-lang.org/overviews/reflection/typetags-manifests.html) it is fairly easy to construct a situation where a `TypeTag` is not in scope and thus `xrayed` will not compile:
 
@@ -181,7 +181,7 @@ Value    | Hello World!
 
 ### XrayIf
 
-Yet another DSL provided out of the box is `xrayIf`, which controls weather the side effect should be executed or not:
+Yet another DSL provided out of the box is `xrayIf`, which controls whether the side effect should be executed or not:
 
 ```scala
 object Main extends App with spells.Spells {
