@@ -5,7 +5,7 @@ In the [CustomRenderingModule](https://github.com/agilesteel/spells/blob/master/
 ```scala
 implicit class NodeOps(node: => xml.Node) extends CustomRendering {
   def rendered(implicit availableWidthInCharacters: spells.StringOpsModule#AvailableWidthInCharacters = SpellsConfig.terminal.WidthInCharacters.value): String =
-    new scala.xml.PrettyPrinter(availableWidthInCharacters, step = 2) format node
+    new xml.PrettyPrinter(availableWidthInCharacters, step = 2) format node
 }
 ```
 
