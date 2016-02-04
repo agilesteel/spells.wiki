@@ -6,14 +6,6 @@ Spells started as a util library, which concentrated on [ANSI escape code](https
 libraryDependencies += "com.github.agilesteel" %% "spells" % "1.6.1"
 ```
 
-### Snapshots
-
-```scala
-resolvers += Resolver.sonatypeRepo("snapshots")
-
-libraryDependencies += "com.github.agilesteel" %% "spells" % "2.0.0-SNAPSHOT"
-```
-
 ### Requirements
 
 * [Java 7](http://java.com/en/download/index.jsp) or greater
