@@ -9,19 +9,19 @@ object Main extends App with spells.Spells {
 ```
 
 ```
--------------------------------------------------------------
+─────────────────────────────────────────────────────────────
                              Xray // printed in green
--------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 17:00:49.059 +0100 CET
-Duration | 27856 nanoseconds
-Location | Main$.delayedEndpoint$Main$1(Main.scala:2)
-HashCode | 1337
-Thread   | Thread[run-main-1,5,run-main-group-1]
-Class    | java.lang.Integer
-Type     | Int
--------------------------------------------------------------
-Value    | 1337 // printed in magenta
--------------------------------------------------------------
+─────────┬───────────────────────────────────────────────────
+DateTime │ Saturday, December 26, 2015 17:00:49.059 +0100 CET
+Duration │ 27856 nanoseconds
+Location │ Main$.delayedEndpoint$Main$1(Main.scala:2)
+HashCode │ 1337
+Thread   │ Thread[run-main-1,5,run-main-group-1]
+Class    │ java.lang.Integer
+Type     │ Int
+─────────┼───────────────────────────────────────────────────
+Value    │ 1337 // printed in magenta
+─────────┴───────────────────────────────────────────────────
 ```
 
 The implementation of `xrayed` is fairly straightforward. The rendering of the `XrayReport`, on the other hand, requires further documentation:
@@ -62,9 +62,9 @@ method: [T](value: T)(implicit evidence$1: reflect.runtime.universe.TypeTag[T])s
 
 This is how spells obtains the location btw (use `.rendered` in conjunction with the [configuration](https://github.com/agilesteel/spells/wiki/Configuration) to get a short `StackTraceElement`):
 ```scala
-1 | object Main extends App with spells.Spells {
-2 |   println(currentLineStackTraceElement)
-3 | }
+1 │ object Main extends App with spells.Spells {
+2 │   println(currentLineStackTraceElement)
+3 │ }
 ```
 
 ```
@@ -92,57 +92,57 @@ object Main extends App with spells.Spells {
 ``` 
 
 ```
-----------------------------------------------------------------------
+──────────────────────────────────────────────────────────────────────
                                  Xray
-----------------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 19:02:30.973 +0100 CET
-Duration | 39218 nanoseconds
-Location | Main$$anonfun$1$$anonfun$2.apply(Main.scala:4)
-HashCode | 1277613390
-Thread   | Thread[run-main-5,5,run-main-group-5]
-Class    | scala.collection.immutable.Range$Inclusive
-Type     | scala.collection.immutable.Range.Inclusive
-----------------------------------------------------------------------
-Value    | scala.collection.immutable.IndexedSeq[Int] with 3 elements:
-         |
-         | 0 | 23
-         | 1 | 24
-         | 2 | 25
-----------------------------------------------------------------------
-------------------------------------------------------------------------------------------------------------------
+─────────┬────────────────────────────────────────────────────────────
+DateTime │ Saturday, December 26, 2015 19:02:30.973 +0100 CET
+Duration │ 39218 nanoseconds
+Location │ Main$$anonfun$1$$anonfun$2.apply(Main.scala:4)
+HashCode │ 1277613390
+Thread   │ Thread[run-main-5,5,run-main-group-5]
+Class    │ scala.collection.immutable.Range$Inclusive
+Type     │ scala.collection.immutable.Range.Inclusive
+─────────┼────────────────────────────────────────────────────────────
+Value    │ scala.collection.immutable.IndexedSeq[Int] with 3 elements:
+         │
+         │ 0 │ 23
+         │ 1 │ 24
+         │ 2 │ 25
+─────────┴────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
                                                        Xray
-------------------------------------------------------------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 19:02:30.972 +0100 CET
-Duration | 80 milliseconds 77850 nanoseconds
-Location | Main$$anonfun$1.apply(Main.scala:4)
-HashCode | 883412118
-Thread   | Thread[run-main-5,5,run-main-group-5]
-Class    | scala.collection.immutable.Vector
-Type     | scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)]
-------------------------------------------------------------------------------------------------------------------
-Value    | scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)] with 3 elements:
-         |
-         | 0 | 23 -> 23 hours
-         | 1 | 24 -> 1 day
-         | 2 | 25 -> 1 day 1 hour
-------------------------------------------------------------------------------------------------------------------
---------------------------------------------------------------------------------------------------------
+─────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────
+DateTime │ Saturday, December 26, 2015 19:02:30.972 +0100 CET
+Duration │ 80 milliseconds 77850 nanoseconds
+Location │ Main$$anonfun$1.apply(Main.scala:4)
+HashCode │ 883412118
+Thread   │ Thread[run-main-5,5,run-main-group-5]
+Class    │ scala.collection.immutable.Vector
+Type     │ scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)]
+─────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────
+Value    │ scala.collection.immutable.IndexedSeq[(Int, scala.concurrent.duration.FiniteDuration)] with 3 elements:
+         │
+         │ 0 │ 23 -> 23 hours
+         │ 1 │ 24 -> 1 day
+         │ 2 │ 25 -> 1 day 1 hour
+─────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────────────────────────────
                                                   Xray
---------------------------------------------------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 19:02:30.971 +0100 CET
-Duration | 143 milliseconds 100882 nanoseconds
-Location | Main$.delayedEndpoint$Main$1(Main.scala:4)
-HashCode | 580131331
-Thread   | Thread[run-main-5,5,run-main-group-5]
-Class    | scala.collection.immutable.Map$Map3
-Type     | scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration]
---------------------------------------------------------------------------------------------------------
-Value    | scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration] with 3 elements:
-         |
-         | 0 | 23 -> 23 hours
-         | 1 | 24 -> 1 day
-         | 2 | 25 -> 1 day 1 hour
---------------------------------------------------------------------------------------------------------
+─────────┬──────────────────────────────────────────────────────────────────────────────────────────────
+DateTime │ Saturday, December 26, 2015 19:02:30.971 +0100 CET
+Duration │ 143 milliseconds 100882 nanoseconds
+Location │ Main$.delayedEndpoint$Main$1(Main.scala:4)
+HashCode │ 580131331
+Thread   │ Thread[run-main-5,5,run-main-group-5]
+Class    │ scala.collection.immutable.Map$Map3
+Type     │ scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration]
+─────────┼──────────────────────────────────────────────────────────────────────────────────────────────
+Value    │ scala.collection.immutable.Map[Int,scala.concurrent.duration.FiniteDuration] with 3 elements:
+         │
+         │ 0 │ 23 -> 23 hours
+         │ 1 │ 24 -> 1 day
+         │ 2 │ 25 -> 1 day 1 hour
+─────────┴──────────────────────────────────────────────────────────────────────────────────────────────
 ```
 
 The side effect can be replaced and globally injected:
@@ -164,19 +164,19 @@ object Main extends App with spells.Spells {
 ```
 
 ```
--------------------------------------------------------------
+─────────────────────────────────────────────────────────────
                     Look at the 3rd line
--------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 19:23:41.314 +0100 CET
-Duration | 8064 nanoseconds
-Machine  | ESP/192.168.178.21
-Location | Main$.delayedEndpoint$Main$1(Main.scala:12)
-HashCode | -969099747
-Thread   | Thread[run-main-e,5,run-main-group-e]
-Type     | java.lang.String
--------------------------------------------------------------
-Value    | Hello World!
--------------------------------------------------------------
+─────────┬───────────────────────────────────────────────────
+DateTime │ Saturday, December 26, 2015 19:23:41.314 +0100 CET
+Duration │ 8064 nanoseconds
+Machine  │ ESP/192.168.178.21
+Location │ Main$.delayedEndpoint$Main$1(Main.scala:12)
+HashCode │ -969099747
+Thread   │ Thread[run-main-e,5,run-main-group-e]
+Type     │ java.lang.String
+─────────┼───────────────────────────────────────────────────
+Value    │ Hello World!
+─────────┴───────────────────────────────────────────────────
 ```
 
 ### XrayIf
@@ -210,19 +210,19 @@ object Main extends App with spells.Spells {
 Saturday, December 26, 2015 19:50:54.191 +0100 CET
 // No Xray here
 Saturday, December 26, 2015 19:50:57.201 +0100 CET
--------------------------------------------------------------
+─────────────────────────────────────────────────────────────
                              Xray
--------------------------------------------------------------
-DateTime | Saturday, December 26, 2015 19:50:57.202 +0100 CET
-Duration | 3 seconds 230912 nanoseconds
-Location | Main$.delayedEndpoint$Main$1(Main.scala:14)
-HashCode | 42
-Thread   | Thread[run-main-1a,5,run-main-group-1a]
-Class    | java.lang.Integer
-Type     | Int
--------------------------------------------------------------
-Value    | 42
--------------------------------------------------------------
+─────────┬───────────────────────────────────────────────────
+DateTime │ Saturday, December 26, 2015 19:50:57.202 +0100 CET
+Duration │ 3 seconds 230912 nanoseconds
+Location │ Main$.delayedEndpoint$Main$1(Main.scala:14)
+HashCode │ 42
+Thread   │ Thread[run-main-1a,5,run-main-group-1a]
+Class    │ java.lang.Integer
+Type     │ Int
+─────────┼───────────────────────────────────────────────────
+Value    │ 42
+─────────┴───────────────────────────────────────────────────
 Saturday, December 26, 2015 19:51:00.231 +0100 CET
 ```
 
