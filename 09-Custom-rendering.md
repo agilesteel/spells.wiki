@@ -111,9 +111,9 @@ scala> println(Array(1.second, 26.hours, 61.minutes).toString)
 scala> println(Array(1.second, 26.hours, 61.minutes).rendered)
 scala.Array[scala.concurrent.duration.FiniteDuration] with 3 elements:
 
-0 | 1 second
-1 | 1 day 2 hours
-2 | 1 hour 1 minute
+0 │ 1 second
+1 │ 1 day 2 hours
+2 │ 1 hour 1 minute
 ```
 
 [:arrow_left:](https://github.com/agilesteel/spells/wiki/08-Human-readable-rendering) | [:arrow_right:](https://github.com/agilesteel/spells/wiki/10-StringOps)
