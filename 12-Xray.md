@@ -9,9 +9,9 @@ object Main extends App with spells.Spells {
 ```
 
 ```
-───────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────────
                              Xray // printed in green
-───────┬───────────────────────────────────────────────────
+─────────┬───────────────────────────────────────────────────
 DateTime │ Saturday, December 26, 2015 17:00:49.059 +0100 CET
 Duration │ 27856 nanoseconds
 Location │ Main$.delayedEndpoint$Main$1(Main.scala:2)
@@ -19,9 +19,9 @@ HashCode │ 1337
 Thread   │ Thread[run-main-1,5,run-main-group-1]
 Class    │ java.lang.Integer
 Type     │ Int
-───────┼───────────────────────────────────────────────────
+─────────┼───────────────────────────────────────────────────
 Value    │ 1337 // printed in magenta
-───────┴───────────────────────────────────────────────────
+─────────┴───────────────────────────────────────────────────
 ```
 
 The implementation of `xrayed` is fairly straightforward. The rendering of the `XrayReport`, on the other hand, requires further documentation:
