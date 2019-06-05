@@ -86,7 +86,7 @@ This means, that `xray` can be called on any expression and it will simply be ev
 object Main extends App with spells.Spells {
   import scala.concurrent.duration._
 
-  val before: Map[Int, Duration] = (23 to 25).map(i => i -> i.hours).toMap
+  val before: Map[Int, Duration] = (23 to 25)     .map(i => i -> i.hours)     .toMap
   val after:  Map[Int, Duration] = (23 to 25).xray.map(i => i -> i.hours).xray.toMap.xray
 }
 ``` 
